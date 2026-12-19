@@ -3,7 +3,7 @@
 
 package:
   name: r-vistime
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ac1983fc620b06afa14b61b4b38814ba61c6e88d9cccce73b89fb8a0d55b9a6f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
